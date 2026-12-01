@@ -71,7 +71,7 @@ def build_caption(
     lines += [
         f"<blockquote>🥂 <b>GET FULL VIDEO</b>\n🌶 {link}\n🌶 {link}</blockquote>",
         "",
-        "┗━━━━ <b>@Linkz_wallah</b> ━━━━┛",
+        "┗━━━━ <b>@GaramKotha</b> ━━━━┛",
     ]
     return "\n".join(lines)
 
