@@ -28,4 +28,4 @@ DB_CHANNEL_ID: int = int(os.getenv("DB_CHANNEL_ID", "-1003977773269"))   # e.g. 
 # ── Sample settings ───────────────────────────────────────────────────────────
 SAMPLE_TTL_SECONDS: int = int(os.getenv("SAMPLE_TTL_SECONDS", "300"))  # auto-delete after 5 min
 SAMPLE_WORKERS: int = int(os.getenv("SAMPLE_WORKERS", "2"))            # parallel ffmpeg jobs
-WATERMARK_TEXT: str = os.getenv("WATERMARK_TEXT", "@linkz_wallah")
+WATERMARK_TEXT: str = os.getenv("WATERMARK_TEXT", "@GaramKotha")
